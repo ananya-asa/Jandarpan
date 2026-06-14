@@ -1,7 +1,7 @@
 # 🛡 JanDarpanAI
 ### Unified Governance Transparency Platform
 
-> *"Making every government rupee visible, trackable, and accountable — to every citizen."*
+
 
 Built by **Team Iron Ledger** for **Protothon 2K26** — Sahyadri College of Engineering & Management, Mangaluru | March 13–14, 2026
 
