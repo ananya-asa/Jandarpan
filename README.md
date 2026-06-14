@@ -32,13 +32,13 @@ Despite India spending lakhs of crores on welfare schemes every year:
 
 ---
 
-## 💡 Our Solution
+## 💡 Our Solution:
 
 JanDarpan is a **5-module citizen-first governance platform** that brings transparency, accountability, and accessibility to public service delivery.
 
 ---
 
-## ✨ Features
+## ✨ Features:
 
 ### 🔍 Module 1 — Quick Eligibility Verification
 - Enter basic details (age, income, category)
