@@ -1,4 +1,4 @@
-# 🛡 JanDarpan
+# 🛡 JanDarpanAI
 ### Unified Governance Transparency Platform
 
 > *"Making every government rupee visible, trackable, and accountable — to every citizen."*
